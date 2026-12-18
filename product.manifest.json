@@ -1,0 +1,18 @@
+{
+  "product_id": "prod-halden-trail-e4e29294",
+  "version": "v1",
+  "language": "python",
+  "rationale": "Single-file stdlib Python app implementing all ProductMold rules (R1-R5) with deterministic virtual-time logic, idempotent mutations, approval workflows, and atomic state persistence.",
+  "build_command": [
+    "/usr/bin/python3",
+    "-m",
+    "py_compile",
+    "src/app.py"
+  ],
+  "run_command": [
+    "/usr/bin/python3",
+    "src/app.py"
+  ],
+  "test_language": "python",
+  "protocol": "stdio_jsonrpc_v1"
+}
