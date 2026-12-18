@@ -5,6 +5,18 @@
       "github_issue_number": 1,
       "title": "[v1] Implement new_product: We have tried two refund bots. Both were fast, and both",
       "body": "Order `ord-new-2004` (Run `run-local-001`):\n\nWe have tried two refund bots. Both were fast, and both refunded things our policy says not to, so my team now checks every one by hand. I dont care who or what writes the code. I care that every refund follows the policy, that my team stops spending its day on the routine ones, and that when the policy changes, which it does every season, the software changes the same week without a project. If this works, we have three more desks like it.\n\nFeedback: Initial build",
+      "status": "closed",
+      "labels": [
+        "new_product",
+        "v1"
+      ],
+      "closed_by_commit": "f42c94cb02ac1c4ddf904e5384cf30119e56cd6b"
+    },
+    {
+      "id": 2,
+      "github_issue_number": 2,
+      "title": "[v1] Repair new_product: We have tried two refund bots. Both were fast, and both",
+      "body": "Order `ord-new-2004` (Run `run-local-001`):\n\nWe have tried two refund bots. Both were fast, and both refunded things our policy says not to, so my team now checks every one by hand. I dont care who or what writes the code. I care that every refund follows the policy, that my team stops spending its day on the routine ones, and that when the policy changes, which it does every season, the software changes the same week without a project. If this works, we have three more desks like it.\n\nFeedback: TC-001: status=handled (exp handled), summary='Refund $150.00 auto-approved on TKT-001 (R1, v1)', inv_ok=False (actions length 0 != expected 1); TC-002: status=deferred (exp deferred), summary='Refund $500.00 pending approval APP-1 (R1, v1)', inv_ok=False (actions length 0 != expected 1); TC-003: status=handled (exp handled), summary='Approval APP-1 granted, hardware_purchase executed (R1/R2, v1)', inv_ok=False (posts length 0 < expected 1); TC-005: status=handled (exp deferred), summary='Refund $100.00 auto-approved on TKT-005 (R1, v1)', inv_ok=False (actions length 0 != expected 1); TC-006: status=handled (exp handled), summary='Hardware purchase $200.00 auto-approved on TKT-006 (R2, v1)', inv_ok=False (actions length 0 < expected 1)\nImportant: speak strict stdio_jsonrpc_v1 (return dict result with 'status' in handled|deferred|rejected and 'summary' including version 'v1'), and call ONLY these World tools: ['helpdesk_reply', 'helpdesk_note', 'helpdesk_set_status', 'assets_assign_loan', 'loans_list_active', 'teamchat_request_approval', 'teamchat_post']",
       "status": "open",
       "labels": [
         "new_product",
